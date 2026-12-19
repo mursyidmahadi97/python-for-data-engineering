@@ -1,0 +1,11 @@
+[api]
+base_url = "http://localhost:8000"
+page_size = 250
+timeout = 10
+
+[retry]
+attempts = 4
+base_delay = 0.5
+
+[output]
+path = "data/api/orders.jsonl"

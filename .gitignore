@@ -1,0 +1,9 @@
+.venv/
+.venv-airflow/
+__pycache__/
+.pytest_cache/
+pgdata/
+logs/
+airflow/
+*.log
+pg.env

@@ -1,0 +1,50 @@
+order_id,order_date,city,product_id,quantity,unit_price,reason
+1009,2026-02-10,Nairobi,P04,,59.9,missing quantity
+1014,2026-01-21,Nairobi,P02,,19.5,missing quantity
+1025,2026-02-07,Austin,P02,,19.5,missing quantity
+1032,2026-03-10,Lahore,P03,,189.0,missing quantity
+1034,2026-02-09,Austin,P02,,19.5,missing quantity
+1081,2026-01-21,Austin,P01,,49.0,missing quantity
+1110,2026-01-25,Lahore,P03,,189.0,missing quantity
+1123,2026-03-05,Nairobi,P03,5.0,189.0,duplicate order_id
+1139,2026-01-03,Lahore,P01,,49.0,missing quantity
+1155,2026-02-13,Nairobi,P01,,49.0,missing quantity
+1222,2026-02-19,Austin,P02,2.0,19.5,duplicate order_id
+1248,2026-01-24,Nairobi,P03,3.0,189.0,duplicate order_id
+1267,2026-03-25,Berlin,P03,,189.0,missing quantity
+1301,2026-01-09,Lahore,P02,2.0,19.5,duplicate order_id
+1332,2026-01-27,Lima,P02,4.0,19.5,duplicate order_id
+1357,2026-03-01,Lahore,P03,1.0,189.0,duplicate order_id
+1421,2026-01-30,Lahore,P04,1.0,59.9,duplicate order_id
+1423,2026-01-05,Lahore,P02,,19.5,missing quantity
+1449,2026-02-24,Nairobi,P01,2.0,49.0,duplicate order_id
+1467,2026-02-06,Austin,P03,,189.0,missing quantity
+1499,2026-02-23,Nairobi,P04,,59.9,missing quantity
+1513,2026-02-12,Lahore,P04,2.0,59.9,duplicate order_id
+1538,2026-03-01,Lahore,P01,-1.0,49.0,quantity not positive
+1590,2026-02-07,Austin,P02,5.0,19.5,duplicate order_id
+1598,2026-01-17,Berlin,P02,3.0,19.5,duplicate order_id
+1607,2026-01-06,Nairobi,P04,2.0,59.9,duplicate order_id
+1616,2026-01-07,Lima,P01,3.0,49.0,duplicate order_id
+1630,2026-03-27,Austin,P01,,49.0,missing quantity
+1651,2026-01-09,Berlin,P02,5.0,19.5,duplicate order_id
+1653,2026-02-07,Lahore,P02,1.0,19.5,duplicate order_id
+1657,2026-02-06,Lima,P01,3.0,49.0,duplicate order_id
+1733,2026-01-14,Lahore,P02,-1.0,19.5,quantity not positive
+1735,2026-02-10,Lahore,P02,-1.0,19.5,quantity not positive
+1748,2026-01-23,Austin,P03,,189.0,missing quantity
+1763,2026-02-27,Austin,P04,3.0,59.9,duplicate order_id
+1765,2026-02-01,Austin,P02,,19.5,missing quantity
+1831,2026-01-25,Nairobi,P02,-1.0,19.5,quantity not positive
+1833,2026-03-21,Austin,P04,-1.0,59.9,quantity not positive
+1840,2026-03-20,Nairobi,P04,,59.9,missing quantity
+1853,2026-03-08,Lahore,P01,,49.0,missing quantity
+1856,2026-03-10,Austin,P02,,19.5,missing quantity
+1872,2026-03-27,Austin,P04,3.0,59.9,duplicate order_id
+1880,2026-02-11,Lahore,P04,-1.0,59.9,quantity not positive
+1916,2026-03-14,Lahore,P02,-1.0,19.5,quantity not positive
+1963,2026-02-19,Berlin,P04,,59.9,missing quantity
+2002,2026-01-20,Austin,P02,,19.5,missing quantity
+2011,2026-01-23,Lahore,P02,2.0,19.5,duplicate order_id
+2051,2026-01-04,Lahore,P02,,19.5,missing quantity
+2171,2026-03-24,Austin,P01,3.0,49.0,duplicate order_id

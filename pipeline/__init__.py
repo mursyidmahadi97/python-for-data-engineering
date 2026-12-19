@@ -1,0 +1,1 @@
+"""A small orders ETL pipeline: extract -> transform -> load."""
